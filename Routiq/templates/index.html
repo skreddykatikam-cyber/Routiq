@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Greedy GBFS Route Planner (Web)</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Greedy Best First Search - Route Planner</h1>
+    <div class="controls">
+      <label>Source: <select id="source"></select></label>
+      <label>Destination: <select id="destination"></select></label>
+      <button id="find">Find Route</button>
+      <button id="reset">Reset</button>
+      <label>Zoom: <input id="zoom" type="range" min="0.5" max="4" step="0.1" value="1.6"></label>
+    </div>
+
+    <div class="visual">
+      <canvas id="graphCanvas" width="900" height="600"></canvas>
+    </div>
+
+    <pre id="output" class="output">Run a search to see results here.</pre>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
